@@ -8,7 +8,7 @@ Curated resources and hands-on code for mastering **Databricks AI/BI** — **AI/
 
 | Demo | Path | What it shows |
 |---|---|---|
-| **External Dashboard Embedding (SSO + OAuth)** | [`embed-dashboard-sso/`](./embed-dashboard-sso/) | Full Flask + `@databricks/aibi-client` reference app minting user-scoped tokens via Service Principal OAuth with `__aibi_external_value` row-level filtering, plus a sample data generator notebook (`Generate Data.ipynb`). |
+| **External Dashboard Embedding (SSO + OAuth)** | [`youssefmrini/databricks-assets/embed-dashboard-aibi`](https://github.com/youssefmrini/databricks-assets/tree/main/embed-dashboard-aibi) | Full Flask + `@databricks/aibi-client` reference app minting user-scoped tokens via Service Principal OAuth with `__aibi_external_value` row-level filtering, plus a sample data generator notebook (`Generate Data.ipynb`). |
 
 ---
 
@@ -46,7 +46,7 @@ Curated resources and hands-on code for mastering **Databricks AI/BI** — **AI/
 
 - **GitHub:** `youssefmrini/aibi-learning`
 - **Visibility:** Public
-- **Status:** Active learning guide and embedding demo.
+- **Status:** Active learning guide. The embedding demo lives in `databricks-assets`.
 - **Related:**
-  - Embedding demo: ./embed-dashboard-sso/
+  - Embedding demo: https://github.com/youssefmrini/databricks-assets/tree/main/embed-dashboard-aibi
   - Roadmap: https://github.com/youssefmrini/databricks-learning
