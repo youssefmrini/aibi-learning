@@ -40,13 +40,13 @@ Curated resources and hands-on code for mastering **Databricks AI/BI** — **AI/
 
 ---
 
-*See also: [`youssefmrini/Databricks-learning`](https://github.com/youssefmrini/Databricks-learning) for the complete Databricks learning roadmap, and [`youssefmrini/Databricks-Assets`](https://github.com/youssefmrini/Databricks-Assets) for importable AI/BI dashboards and notebooks.*
+*See also: [`youssefmrini/databricks-learning`](https://github.com/youssefmrini/databricks-learning) for the complete Databricks learning roadmap, and [`youssefmrini/databricks-assets`](https://github.com/youssefmrini/databricks-assets) for importable AI/BI dashboards and notebooks.*
 
 ## Repository details
 
-- **GitHub:** `youssefmrini/AIBI_Learning`
+- **GitHub:** `youssefmrini/aibi-learning`
 - **Visibility:** Public
 - **Status:** Active learning guide and embedding demo.
 - **Related:**
   - Embedding demo: ./embed-dashboard-sso/
-  - Roadmap: https://github.com/youssefmrini/Databricks-learning
+  - Roadmap: https://github.com/youssefmrini/databricks-learning
